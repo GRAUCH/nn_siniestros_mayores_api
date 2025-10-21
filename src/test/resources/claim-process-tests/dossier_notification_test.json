@@ -1,0 +1,605 @@
+{
+  "agente": null,
+  "candidato": {
+    "apellidos": "Senlure null",
+    "codigoPostal": "28008",
+    "codigoST": "036729",
+    "companya": {
+      "cif": "vvv",
+      "claveDGS": "INGNN",
+      "codigoPostal": null,
+      "codigoST": "1031",
+      "companyaId": "{8C175694-573D-E211-AE32-000C29B46989}",
+      "configuracionAvanzada": {
+        "bajaLogica": null,
+        "documentacionSiniestro": null,
+        "esCompanya": false,
+        "esGrupo": false,
+        "esScor": false,
+        "fechaFin": null,
+        "fechaInicio": null,
+        "formaEnvio": null,
+        "generaClaveTUW": false,
+        "gestionConOficina": false,
+        "motivoRechazo": null,
+        "notificacion": null,
+        "porcentajeCompanya": null,
+        "porcentajeGrupo": null,
+        "porcentajeScor": null
+      },
+      "direccion": null,
+      "directorioEditran": null,
+      "email": "marga.torres@scortelemed.com",
+      "erpUnidadNegocio": "1",
+      "extension": null,
+      "fax": null,
+      "fechaBorrado": null,
+      "listaContactos": null,
+      "listaDocumentacionCompanya": null,
+      "listaProductos": null,
+      "localidad": null,
+      "nivel": "1",
+      "nodoAlfresco": "workspace://SpacesStore/71d0699c-e2f9-4ce4-91db-64f319ab227c",
+      "nombre": "ING NN Siniestros",
+      "pais": "España",
+      "paquetes": null,
+      "provincia": null,
+      "servicios": null,
+      "telefonoScor": "902111111",
+      "tipoCompanya": {
+        "_value_": "BANCO"
+      },
+      "web": null
+    },
+    "correo1": null,
+    "correo2": null,
+    "direccion": "CALLE Ferraz 43nullnull",
+    "edadActuarial": "50",
+    "esMenorDeEdad": false,
+    "estadoCivil": null,
+    "fechaBorrado": null,
+    "fechaNacimiento": "2024/01/11",
+    "iban": null,
+    "idCandidato": "{300AE788-164B-EE11-8DA3-005056AA9D52}",
+    "interviniente": "92477675B",
+    "localidad": "AJALVIR",
+    "lugarNacimiento": null,
+    "nombre": "Prueblure",
+    "numCuenta": null,
+    "numeroDocumento": "92477675B",
+    "pais": "España",
+    "provincia": "Madrid",
+    "sexo": {
+      "_value_": "MUJER"
+    },
+    "telefono1": "646388376",
+    "telefono2": "646388376",
+    "telefono3": null,
+    "telefono4": null,
+    "telefonoPreferido": "+34646388376",
+    "tipoCandidato": {
+      "_value_": "NORMAL"
+    },
+    "tipoDocumento": {
+      "_value_": "DNI"
+    },
+    "tipoTelefono1": {
+      "_value_": "MOVIL"
+    },
+    "tipoTelefono2": {
+      "_value_": "FIJO"
+    },
+    "tipoTelefono3": {
+      "_value_": "FIJO"
+    },
+    "tipoTelefono4": {
+      "_value_": "FIJO"
+    }
+  },
+  "claveValidacion": "QWPP3JG3",
+  "coberturasExpediente": [
+    {
+      "capitalCobertura": null,
+      "codCobCliente": null,
+      "codResultadoCobertura": null,
+      "contratada": true,
+      "desCobCliente": null,
+      "exclusiones": null,
+      "fechaVencimiento": null,
+      "informesMedicos": null,
+      "notas": null,
+      "obligatoria": false,
+      "resultadoCobertura": null,
+      "scorCoberturadelexpedienteid": null,
+      "valoracionCapital": null,
+      "valoracionPrima": null,
+      "valoracionTemporal": null,
+      "coberturaId": "{198C9701-E49A-E311-959A-000C29629BE8}",
+      "codigoCobertura": "FAL0001",
+      "indiceCobertura": 1,
+      "limiteCobertura": "10000000",
+      "nombreCobertura": "Fallecimento ING",
+      "obligatorio": true
+    },
+    {
+      "capitalCobertura": null,
+      "codCobCliente": null,
+      "codResultadoCobertura": null,
+      "contratada": true,
+      "desCobCliente": null,
+      "exclusiones": null,
+      "fechaVencimiento": null,
+      "informesMedicos": null,
+      "notas": null,
+      "obligatoria": false,
+      "resultadoCobertura": null,
+      "scorCoberturadelexpedienteid": null,
+      "valoracionCapital": null,
+      "valoracionPrima": null,
+      "valoracionTemporal": null,
+      "coberturaId": "{33DA6B24-D790-E011-BDB8-000C29C88FD1}",
+      "codigoCobertura": "COB5",
+      "indiceCobertura": 2,
+      "limiteCobertura": "10000000",
+      "nombreCobertura": "Fallecimiento",
+      "obligatorio": true
+    },
+    {
+      "capitalCobertura": null,
+      "codCobCliente": null,
+      "codResultadoCobertura": null,
+      "contratada": false,
+      "desCobCliente": null,
+      "exclusiones": null,
+      "fechaVencimiento": null,
+      "informesMedicos": null,
+      "notas": null,
+      "obligatoria": false,
+      "resultadoCobertura": null,
+      "scorCoberturadelexpedienteid": null,
+      "valoracionCapital": null,
+      "valoracionPrima": null,
+      "valoracionTemporal": null,
+      "coberturaId": "{F2B4394A-E55B-E211-AE32-000C29B46989}",
+      "codigoCobertura": "ILT",
+      "indiceCobertura": 3,
+      "limiteCobertura": "10000000",
+      "nombreCobertura": "Incapacidad Laboral Transitoria",
+      "obligatorio": true
+    },
+    {
+      "capitalCobertura": null,
+      "codCobCliente": null,
+      "codResultadoCobertura": null,
+      "contratada": false,
+      "desCobCliente": null,
+      "exclusiones": null,
+      "fechaVencimiento": null,
+      "informesMedicos": null,
+      "notas": null,
+      "obligatoria": false,
+      "resultadoCobertura": null,
+      "scorCoberturadelexpedienteid": null,
+      "valoracionCapital": null,
+      "valoracionPrima": null,
+      "valoracionTemporal": null,
+      "coberturaId": "{32DA6B24-D790-E011-BDB8-000C29C88FD1}",
+      "codigoCobertura": "COB4",
+      "indiceCobertura": 4,
+      "limiteCobertura": "10000000",
+      "nombreCobertura": "Invalidez",
+      "obligatorio": true
+    }
+  ],
+  "codigoCierre": null,
+  "codigoEstado": {
+    "_value_": "ACEPTADO"
+  },
+  "codigoProductoCIA": "SENIOR",
+  "codigoST": "00061401",
+  "cumulo": null,
+  "datosCriticos": null,
+  "documentoSiniestros": null,
+  "duracionPoliza": null,
+  "erpCompanya": "00001",
+  "erpUnidadDeNegocio": "SP21",
+  "errorTUW": null,
+  "estadoTUW": {
+    "_value_": "NO_REALIZADA"
+  },
+  "estadoUltimaLlamada": null,
+  "euwReferenceCode": null,
+  "expedienteId": "{135EF7AE-79B0-EE11-8DA3-005056AA9D52}",
+  "expedienteTarificado": false,
+  "fechaApertura": "2024/01/11",
+  "fechaAperturaSiniestro": "2024/01/11",
+  "fechaBajaPoliza": null,
+  "fechaBorrado": null,
+  "fechaCierre": null,
+  "fechaDeAltaPoliza": null,
+  "fechaDemorado": null,
+  "fechaEntrada": null,
+  "fechaEnvioPruebas": null,
+  "fechaFinalizacionTuw": null,
+  "fechaPrimeraComunicacionCandidato": null,
+  "fechaPrimeraComunicacionNoPresentadoCita": null,
+  "fechaSiniestro": "2024/01/11",
+  "fechaSolicitud": "2024/01/11",
+  "fechaUltimoCambioEstado": "2024/01/11",
+  "fechaVencimientoCobro": null,
+  "fechaVencimientoSolicitud": null,
+  "formaPagoPrima": null,
+  "formaPagoPrimas": null,
+  "franjaHoraria": null,
+  "importePrimasPagadas": null,
+  "listaDocumentos": null,
+  "listaSiniestros": [
+    {
+      "anticipos": null,
+      "bloqueoPagos": true,
+      "clausulaspoliza": null,
+      "codigoCIE": "{6CFDF2C0-0E3F-ED11-9BA2-005056AA9D52}",
+      "codigoCie": {
+        "codigoCie": "77",
+        "codigoST": "Amputaciones -Amputación de cuatro dedos de una mano",
+        "diasBaja": 50000
+      },
+      "codigoSt": "G2024012311",
+      "cumpleCarencias": true,
+      "cumpleExclusiones": true,
+      "descripcion": "Descripcion",
+      "diasConsumidos": "0",
+      "diasEstimados": "50",
+      "diasPendientes": null,
+      "duracionSiniestro": null,
+      "estadoTramitacion": {
+        "_value_": "REVISION_ADMINISTRATIVA"
+      },
+      "fechaAltaMedica": "2160-12-02T00:00:00+01:00",
+      "fechaApertura": null,
+      "fechaBaja": "2024/01/11",
+      "fechaDeclaracion": null,
+      "fechaInicioDerechos": null,
+      "fechaModificacion": "2024/01/11",
+      "fechaOcurrencia": "2024/01/11",
+      "fechaPrimerPago": null,
+      "fechaProximaIntervencion": null,
+      "fechaReserva": "2024/01/11",
+      "fechaRevision": null,
+      "fechaSintomas": null,
+      "franquicia": "0",
+      "garantia": null,
+      "importeReserva": "50000",
+      "informacionComplementaria": null,
+      "ingresosAnuales": null,
+      "limitaciones": null,
+      "observaciones": null,
+      "pagos": [
+        {
+          "beneficiario": null,
+          "codigoST": "00000464",
+          "comentarios": "FECHA PAGO: 2024/01/11\nIMPORTE PAGO: 75€\n",
+          "descripcion": null,
+          "diasIndemnizados": null,
+          "estadoPago": {
+            "_value_": "ACEPTADO"
+          },
+          "fechaEmision": "2024-01-11T15:02:00+01:00",
+          "fechaEstado": "2024-01-11T00:00:00+01:00",
+          "fechaFactura": "2024-01-11T00:00:00+01:00",
+          "fechaFin": null,
+          "fechaInicio": "2024-01-12T00:00:00+01:00",
+          "idPago": "{C22C59FE-89B0-EE11-8DA3-005056AA9D52}",
+          "importe": "75",
+          "importeBruto": "75",
+          "numFactura": "8945",
+          "porcentajeRetencion": null,
+          "proveedor": {
+            "codigoPostal": "28046",
+            "codigoST": "10542",
+            "contactoPrincipal": null,
+            "direccion": "Pso. Castellana, 135 - 10 A-B",
+            "email": null,
+            "fax": null,
+            "formaEnvio": {
+              "_value_": "EMAIL"
+            },
+            "horarioCentroMedico": null,
+            "laboratorioExterno": null,
+            "localidad": "Madrid",
+            "mensajeria": null,
+            "nif": "B72717861",
+            "nombre": "NEWCO TELEMED",
+            "numeroCuenta": "ES87-0049-1804-17-2510456250",
+            "otSinCostes": false,
+            "pais": "España",
+            "proveedorId": "{9B0BFF7A-9B5E-EE11-8DA3-005056AA9D52}",
+            "provincia": "Madrid",
+            "telefono": null,
+            "tieneLaboratorio": {
+              "_value_": "SI"
+            },
+            "tipoProveedor": {
+              "_value_": "CENTRO_MEDICO_LABORATORIO"
+            }
+          },
+          "rendimientoSujeto": null,
+          "reservaRestante": null,
+          "tipoIva": null,
+          "tipoMetodoPago": {
+            "_value_": "TRANSFERENCIA_EXTERNA"
+          },
+          "tipoPago": {
+            "_value_": "FINAL"
+          },
+          "tipoPerceptor": {
+            "_value_": "COLABORADOR"
+          },
+          "tipoSubPago": {
+            "_value_": "MEDICO"
+          }
+        },
+        {
+          "beneficiario": null,
+          "codigoST": "00000465",
+          "comentarios": null,
+          "descripcion": null,
+          "diasIndemnizados": null,
+          "estadoPago": null,
+          "fechaEmision": "2024-01-11T15:03:00+01:00",
+          "fechaEstado": null,
+          "fechaFactura": null,
+          "fechaFin": null,
+          "fechaInicio": "2024-01-11T00:00:00+01:00",
+          "idPago": "{8729580F-8AB0-EE11-8DA3-005056AA9D52}",
+          "importe": "50000",
+          "importeBruto": "50000",
+          "numFactura": null,
+          "porcentajeRetencion": null,
+          "proveedor": null,
+          "rendimientoSujeto": null,
+          "reservaRestante": null,
+          "tipoIva": null,
+          "tipoMetodoPago": {
+            "_value_": "TRANSFERENCIA_EXTERNA"
+          },
+          "tipoPago": {
+            "_value_": "FINAL"
+          },
+          "tipoPerceptor": {
+            "_value_": "ASEGURADO"
+          },
+          "tipoSubPago": null
+        }
+      ],
+      "polizaNN": "100000140930",
+      "porcentajeMinusvalia": null,
+      "profesion": null,
+      "provisiones": [
+        {
+          "codigoST": null,
+          "fechaProvision": "2024-01-11T14:54:00+01:00",
+          "idProvision": "{AB3203C7-88B0-EE11-8DA3-005056AA9D52}",
+          "importe": "50000",
+          "tipoProvision": {
+            "_value_": "RESERVA_SINIESTRO"
+          },
+          "tipoReserva": null
+        },
+        {
+          "codigoST": null,
+          "fechaProvision": "2024-01-11T14:55:00+01:00",
+          "idProvision": "{A391B9D2-88B0-EE11-8DA3-005056AA9D52}",
+          "importe": "75",
+          "tipoProvision": {
+            "_value_": "RESERVA_COLABORADOR"
+          },
+          "tipoReserva": {
+            "_value_": "MEDICO"
+          }
+        }
+      ],
+      "proximaIntervencion": false,
+      "siniestroId": "{57C68EF5-79B0-EE11-8DA3-005056AA9D52}",
+      "siniestroNN": "20700219219",
+      "siniestroRelacionado": null,
+      "textoBeneficiarios": "null-null ",
+      "tipoCausaAccidente": {
+        "_value_": "INV_CIRC_AVION"
+      },
+      "tipoDano": {
+        "_value_": "ASISTENCIA_MEDICA"
+      },
+      "tipoGrupoProfesional": null,
+      "tipoPrestacion": null,
+      "ysi": "1111"
+    }
+  ],
+  "motivoAnulacion": null,
+  "nodoAlfresco": "workspace://SpacesStore/3cab64d0-545b-4237-a4d9-95ccb66a62ef",
+  "nombreOficina": null,
+  "nombreProductoCIA": null,
+  "numCertificado": null,
+  "numPoliza": "100000140930",
+  "numSolicitud": "0",
+  "numSubPoliza": null,
+  "numSuplemento": null,
+  "numTelefonoCompania": null,
+  "observaciones": null,
+  "ownerId": "{080F1553-60C4-E511-AC63-000C29C4EEE8}",
+  "ownerLogin": null,
+  "paquetes": null,
+  "polizaEmabargada": null,
+  "polizaEmbargada": null,
+  "preguntasRespuestas": null,
+  "processIdBPM": "/SCOR Users/España/DUMMY#Default-209.0/122149/0",
+  "producto": {
+    "campanaId": "{D0DCAD15-1888-E311-959A-000C29629BE8}",
+    "carencia": null,
+    "codigoProductoCompanya": "SENIOR",
+    "codigoST": "000226",
+    "documentacionProducto": null,
+    "franquicia": null,
+    "idProcesoBPM": "SCOR Users/España/DUMMY",
+    "limiteAutonomia": "1000",
+    "listaCoberturas": null,
+    "maximoModificacionesTUW": 0,
+    "nombre": "NN Contigo SENIOR",
+    "numReintentosContCandid": "9",
+    "plazoCeseIloc": "7",
+    "plazoModificacionesTUW": 0,
+    "plazoReintentoIloc": "3,50",
+    "plazocesenorespuesta": "7",
+    "plazorecepdocumentacion": "30",
+    "productoId": "{4952CDA0-013F-ED11-9BA2-005056AA9D52}",
+    "referenciaAlfresco": null,
+    "smsAlRecibir": false,
+    "smsNoLocalizado": false,
+    "smsrecordatoriocita": "24",
+    "smsrecordatoriocitatuw": "24",
+    "textoSMSAlRecibir": null,
+    "textoSMSNoLocalizado": null,
+    "tienePruebasMedicas": true,
+    "tieneTarificacion": true,
+    "tramitarPruebasTuw": false,
+    "urlAlfresco": null
+  },
+  "servicios": [
+    {
+      "codigoST": "040935",
+      "codigoStFacturacion": "001726",
+      "companyaServicio": null,
+      "enviadoErp": false,
+      "expedienteServicioId": "{335EF7AE-79B0-EE11-8DA3-005056AA9D52}",
+      "nombre": "Siniestro Generales",
+      "precio": "0",
+      "servicioCreadoTUW": false,
+      "tipoServicio": null
+    }
+  ],
+  "situacionPoliza": {
+    "_value_": "EN_VIGOR"
+  },
+  "situacionpoliza": {
+    "_value_": "EN_VIGOR"
+  },
+  "solicitudDeCopiaDeResultadosMedicos": false,
+  "sucursal": {
+    "agente": null,
+    "canalBancario": null,
+    "codigoBancarioOficina": "1031",
+    "emailOficina": null,
+    "faxOficina": null,
+    "nombreOficina": null,
+    "telefonoOficina": null
+  },
+  "sumaAsegurada": null,
+  "tarificacion": {
+    "estadoTarificacion": null,
+    "finalizadoTarificacion": false,
+    "observaciones": null
+  },
+  "tipoExpediente": {
+    "_value_": "SINIESTROS"
+  },
+  "tipoMotivoEstadoExpediente": {
+    "_value_": "PTE_CIA"
+  },
+  "tomador": {
+    "apellidos": "Senlure null",
+    "codigoPostal": "28008",
+    "codigoST": "036729",
+    "companya": {
+      "cif": "vvv",
+      "claveDGS": "INGNN",
+      "codigoPostal": null,
+      "codigoST": "1031",
+      "companyaId": "{8C175694-573D-E211-AE32-000C29B46989}",
+      "configuracionAvanzada": {
+        "bajaLogica": null,
+        "documentacionSiniestro": null,
+        "esCompanya": false,
+        "esGrupo": false,
+        "esScor": false,
+        "fechaFin": null,
+        "fechaInicio": null,
+        "formaEnvio": null,
+        "generaClaveTUW": false,
+        "gestionConOficina": false,
+        "motivoRechazo": null,
+        "notificacion": null,
+        "porcentajeCompanya": null,
+        "porcentajeGrupo": null,
+        "porcentajeScor": null
+      },
+      "direccion": null,
+      "directorioEditran": null,
+      "email": "marga.torres@scortelemed.com",
+      "erpUnidadNegocio": "1",
+      "extension": null,
+      "fax": null,
+      "fechaBorrado": null,
+      "listaContactos": null,
+      "listaDocumentacionCompanya": null,
+      "listaProductos": null,
+      "localidad": null,
+      "nivel": "1",
+      "nodoAlfresco": "workspace://SpacesStore/71d0699c-e2f9-4ce4-91db-64f319ab227c",
+      "nombre": "ING NN Siniestros",
+      "pais": "España",
+      "paquetes": null,
+      "provincia": null,
+      "servicios": null,
+      "telefonoScor": "902111111",
+      "tipoCompanya": {
+        "_value_": "BANCO"
+      },
+      "web": null
+    },
+    "correo1": null,
+    "correo2": null,
+    "direccion": "CALLE Ferraz 43nullnull",
+    "edadActuarial": "50",
+    "esMenorDeEdad": false,
+    "estadoCivil": null,
+    "fechaBorrado": null,
+    "fechaNacimiento": "2024/01/11",
+    "iban": null,
+    "idCandidato": "{300AE788-164B-EE11-8DA3-005056AA9D52}",
+    "interviniente": "92477675B",
+    "localidad": "AJALVIR",
+    "lugarNacimiento": null,
+    "nombre": "Prueblure",
+    "numCuenta": null,
+    "numeroDocumento": "92477675B",
+    "pais": "España",
+    "provincia": "Madrid",
+    "sexo": {
+      "_value_": "MUJER"
+    },
+    "telefono1": "646388376",
+    "telefono2": "646388376",
+    "telefono3": null,
+    "telefono4": null,
+    "telefonoPreferido": "+34646388376",
+    "tipoCandidato": {
+      "_value_": "NORMAL"
+    },
+    "tipoDocumento": {
+      "_value_": "DNI"
+    },
+    "tipoTelefono1": {
+      "_value_": "MOVIL"
+    },
+    "tipoTelefono2": {
+      "_value_": "FIJO"
+    },
+    "tipoTelefono3": {
+      "_value_": "FIJO"
+    },
+    "tipoTelefono4": {
+      "_value_": "FIJO"
+    }
+  },
+  "vencimientoCobro": null
+}

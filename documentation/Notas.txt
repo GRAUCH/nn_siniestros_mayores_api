@@ -1,0 +1,7 @@
+1- Pasos para actualizar la edad del tomador del seguro (temporal hasta que se realize el cambio)
+   
+   El dosier debe estar en estado "Aceptado" y Motivo de estado "Por Compañia"
+	Pasos:
+	1- Se introduce el  Iban erroneo con la fecha de nacimiento sea menor de 18 años. (esto debe ser asi para que no te registre un usuario con un iban incorrecto). Esperar el tiempo que haya decidido Newco Telemed para que se ejecute la aplicacion (ahora mismo son 15 minutos).
+
+	2- Se actualiza a la fecha buena y el iban bueno ya para que quede registrado. esperar otra vez el tiempo para que el cambi quede efectuado

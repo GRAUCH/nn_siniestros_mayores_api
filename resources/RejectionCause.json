@@ -1,0 +1,68 @@
+[
+    {
+        "codeNN":14,
+        "nameNN":"Non-payment of insurance premium",
+        "codeNewco":13,
+        "nameNewco":"FALTA_PAGO_PRIMAS"
+    },
+    {
+        "codeNN":18,
+        "nameNN":"Exclusion",
+        "codeNewco":19,
+        "nameNewco":"EXCLUSION"
+    },
+    {
+        "codeNN":29,
+        "nameNN":"Warranty does not apply/no coverage",
+        "codeNewco":44,
+        "nameNewco":"GARANTIA_NO_ENCONTRADA"
+    },
+    {
+        "codeNN":30,
+        "nameNN":"Prescription",
+        "codeNewco":35,
+        "nameNewco":"PRESCRIPCIOON"
+    },
+    {
+        "codeNN":31,
+        "nameNN":"Insurance Company decision",
+        "codeNewco":38,
+        "nameNewco":"POR_CIA"
+    },
+    {
+        "codeNN":32,
+        "nameNN":"Date of loss after de validity of the policy",
+        "codeNewco":18,
+        "nameNewco":"FECHA_POS_SUSCRIPCION"
+    },
+    {
+        "codeNN":33,
+        "nameNN":"Does not meet the conditions/requirements",
+        "codeNewco":30,
+        "nameNewco":"NO_CUMPLE_REQUISITOS"
+    },
+    {
+        "codeNN":34,
+        "nameNN":"Insured refuses to provide evidence",
+        "codeNewco":16,
+        "nameNewco":"ASEGURADO_NO_APORTA_PREUBAS"
+    },
+    {
+        "codeNN":36,
+        "nameNN":"Undeclared background",
+        "codeNewco":20,
+        "nameNewco":"PREEXISTENCIA"
+    },
+    {
+        "codeNN":37,
+        "nameNN":"Policy is not in force",
+        "codeNewco":15,
+        "nameNewco":"POLIZA_NO_EN_VIGOR"
+    },
+    {
+        "codeNN":48,
+        "nameNN":"Date of loss prior to validity of the policy",
+        "codeNewco":17,
+        "nameNewco":"FECHA_ANT_SUSCRIPCION"
+    }
+]

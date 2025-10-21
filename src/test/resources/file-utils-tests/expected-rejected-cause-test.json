@@ -1,0 +1,14 @@
+[
+    {
+        "codeNN": 1,
+        "nameNN": "Irregular documentation",
+        "codeNewco": 25,
+        "nameNewco": "OTROS"
+    },
+    {
+        "codeNN": 14,
+        "nameNN": "Non-payment of insurance premium",
+        "codeNewco": 13,
+        "nameNewco": "FALTA_PAGO_PRIMAS"
+    }
+]

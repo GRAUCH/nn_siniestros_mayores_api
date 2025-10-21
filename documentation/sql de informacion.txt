@@ -1,0 +1,39 @@
+-- Prueba para ver que el COALESCE te muestra el dosier que pertenece a la consulta hecha en el primer parametro ( ademas de cumplirse las condicion AND de requestNo y evaluationNum) en dossiers si
+select *
+from dossiers
+where evaluationnum =COALESCE(  
+	(  
+		SELECT evaluationNum
+		FROM dossiers  
+		WHERE claimid = '20700204434' 
+		AND damageSeq = '2080105527'
+		AND evaluationNum IS NOT NULL 
+	),-1) 
+AND requestNo = '1' and evaluationNum IS NULL;
+---------------------------------------------------------
+
+-- Prueba para ver que actualiza el evaluationNum de indemnity a un dossier que existe
+UPDATE indemnity
+SET evaluationNum = COALESCE(  
+	(  
+		SELECT evaluationNum
+		FROM dossiers  
+		WHERE claimid = '20700204434' 
+		AND damageSeq = '2080105527'
+		AND evaluationNum IS NOT NULL 
+	),-1) 
+WHERE reportNo = id  and evaluationNum IS NULL;
+----------------------------------------------------------------
+
+-- Prueba para ver que actualiza el evaluationNum de indemnity a un dossier que no existe por tanto la actualiza a -1
+UPDATE indemnity
+SET evaluationNum = COALESCE(  
+	(  
+		SELECT evaluationNum
+		FROM dossiers  
+		WHERE claimid = '20700199653' 
+		AND damageSeq = '2080102787'
+		AND evaluationNum IS NOT NULL 
+	),-1) 
+WHERE reportNo = id  and evaluationNum IS NULL;
+

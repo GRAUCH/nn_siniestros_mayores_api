@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS payments(
+	id SERIAL PRIMARY KEY , 
+	claimId TEXT NOT NULL,
+	damageSeq INTEGER NOT NULL,
+	claimExpenseSeq INTEGER NOT NULL,
+	expenseSum REAL NOT NULL, 
+	requestNo INTEGER NOT NULL,
+	reportNo INTEGER NOT NULL,
+	accountNo TEXT,
+	physicalOrLegalPerson INTEGER NOT NULL,
+	nifCif TEXT NOT NULL,
+	benefType TEXT NOT NULL,
+	vat REAL NOT NULL,
+	status TEXT, 
+	message TEXT,
+	crmPaymentId TEXT NOT NULL,
+	crmReserveId TEXT NOT NULL,
+	dateTime timestamp ,
+	FOREIGN KEY (claimId) REFERENCES dossiers (claimId)
+)

@@ -1,0 +1,56 @@
+[
+    {
+        "codeNN":1,
+        "nameNN":"Por compañía",
+        "codeNewco":38,
+        "nameNewco":"POR_CIA"
+    },
+    {
+        "codeNN":2,
+        "nameNN":"Recaída",
+        "codeNewco":7,
+        "nameNewco":"RECAIDA"
+    },
+    {
+        "codeNN":3,
+        "nameNN":"Reclamación judicial",
+        "codeNewco":9,
+        "nameNewco":"RECLAMACION_JUDICIAL"
+    },
+    {
+        "codeNN":4,
+        "nameNN":"Revisión administrativa",
+        "codeNewco":3,
+        "nameNewco":"REVISION_ADMINISTRATIVA"
+    },
+    {
+        "codeNN":5,
+        "nameNN":"Revisión médica",
+        "codeNewco":4,
+        "nameNewco":"REVISION_MEDICA"
+    },
+    {
+        "codeNN":6,
+        "nameNN":"Pendiente compañía",
+        "codeNewco":39,
+        "nameNewco":"PTE_CIA"
+    },
+    {
+        "codeNN":7,
+        "nameNN":"Pendiente documentación asegurado",
+        "codeNewco":1,
+        "nameNewco":"PTE_DOC_ASEGURADO"
+    },
+    {
+        "codeNN":8,
+        "nameNN":"Pendiente IQ",
+        "codeNewco":6,
+        "nameNewco":"PENDIENTE_IQ"
+    },
+    {
+        "codeNN":9,
+        "nameNN":"Pendiente valorador",
+        "codeNewco":5,
+        "nameNewco":"PENDIENTE_VALORADOR"
+    }
+]

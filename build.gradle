@@ -1,0 +1,129 @@
+plugins {
+	id 'java'
+	id 'application' 
+	id 'jacoco'
+}
+
+group 'com.velogica.batch.nnsiniestrosmayoresapi'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+sourceSets {
+	main {
+		java {
+			srcDirs = ['src/main/java', '$buildDir/generated/src/main/java']
+		}
+		 
+		resources {
+			srcDirs = ['src/main/resources']
+		}
+	}
+
+	test {
+		java {
+			srcDirs = ['src/test/java']
+		}
+		
+		resources {
+			srcDirs = ['src/test/resources']
+		}
+	}
+}
+
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+
+	// Log4j2 + Sl4j
+ 	implementation 'org.apache.logging.log4j:log4j-api:2.17.2'
+  	implementation 'org.apache.logging.log4j:log4j-core:2.17.2'
+  	implementation 'org.apache.logging.log4j:log4j-slf4j-impl:2.17.2'
+	implementation 'org.slf4j:log4j-over-slf4j:1.7.36'
+  	
+  	// commons-lang3
+	implementation 'org.apache.commons:commons-lang3:3.12.0'
+	
+	// Lombok
+	compileOnly 'org.projectlombok:lombok:1.18.24'
+	annotationProcessor 'org.projectlombok:lombok:1.18.24'  
+
+	//postgresql-jdbc
+	implementation 'org.postgresql:postgresql:42.6.0'
+	
+	// commons-collections4
+	implementation 'org.apache.commons:commons-collections4:4.4'
+	
+	//javax.xml.soap-api
+	implementation 'javax.xml.soap:javax.xml.soap-api:1.4.0'
+	
+	//jaxrpc-api
+	implementation 'javax.xml:jaxrpc-api:1.1'
+	
+	//javax.mail-api
+	implementation 'com.sun.mail:javax.mail:1.6.2'
+	
+	//axis
+	implementation 'org.apache.axis:axis:1.4'
+	
+	// commons-discovery
+	implementation 'commons-discovery:commons-discovery:0.5'
+	
+	// axis-wsdl4j
+	implementation 'axis:axis-wsdl4j:1.5.1'
+	
+	// gson
+	implementation 'com.google.code.gson:gson:2.10.1'
+	
+	//mockito latest version for java 8
+	testImplementation 'org.mockito:mockito-inline:4.11.0'
+	testImplementation 'org.mockito:mockito-junit-jupiter:4.11.0'
+	
+	// Librerias no subidas a nexus
+    implementation fileTree(dir: 'libs', include: ['*.jar']) 
+    
+}
+
+jar {
+	manifest {
+		attributes(
+			'Main-Class': 'com.velogica.batch.nnsiniestrosmayoresapi.NNSiniestrosMayoresApiApp'
+		)
+	}
+}
+
+//-------  tasks for tests     ------------
+
+//These two tasks do not use the junit-jupiter version of the gradle architecture because that version does not work in the latest 
+//versions of eclipse and we do not want to update the junit-jupiter framework in the gradle architecture because it can crash other projects.
+testing {
+    suites {
+        // Configure the built-in test suite
+        test {
+            // Use JUnit Jupiter test framework
+            useJUnitJupiter('5.10.1')
+       }
+    } 
+}
+
+//These two tasks serve us to execute the coverage, these tasks are not in the gradle architecture because you may not want to execute 
+//the coverage in most of the projects. 
+//But if we migrate to visual studio code ide we need these tasks because without them you can not run the coverage plugin of that ide.
+jacocoTestReport {
+    reports {
+		xml.required = true
+        // xml.enabled true 
+		xml.destination = file("./build/reports/jacoco/test/cov.xml")
+    }
+}
+ 
+plugins.withType(JacocoPlugin) {
+    tasks["test"].finalizedBy 'jacocoTestReport'
+}
+//-------  tasks for tests     ------------
